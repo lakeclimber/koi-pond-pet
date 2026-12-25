@@ -16,3 +16,8 @@ The extension manifest declares `<all_urls>` host permission and content-script 
 
 ## Publish documentation only
 In a new public documentation-only repository commit `README.md` and `docs/index.html`; choose Settings → Pages → Deploy from a branch → main → /docs. Preserve private extension source.
+
+## Homepage and topics
+
+- **Live demo / homepage:** https://lakeclimber.github.io/koi-pond-pet/
+- **Suggested repository topics:** `chrome-extension`, `manifest-v3`, `virtual-pet`, `koi`, `browser-extension`, `github-pages`
